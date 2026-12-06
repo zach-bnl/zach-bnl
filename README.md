@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # Hi, I’m Zach
 
 I’m an AI and data adoption advisor and adjunct instructor at CMKL University in Bangkok. I help organizations identify where AI and data can improve how they work and turn those opportunities into projects with measurable outcomes.
@@ -21,6 +19,8 @@ The course project, **Kru Khu Khit**, is a tutoring app that students develop in
 For CMKL course inquiries, email [zach@cmkl.ac.th](mailto:zach@cmkl.ac.th).
 
 <!--
+## Hi there 👋
+
 **zach-bnl/zach-bnl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
